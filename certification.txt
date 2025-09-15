@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the KerolosShenouda 1.0
+---------------------------------------------------
+
+app_name - 						KerolosShenouda
+app_alias - 					kerolosshenouda
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Suhaj
+app_author_country - 			Egypt
+app_password - 					dKTokQv7e5oE
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Friday 12th of September 2025 11:42:56 PM
+
+https://webintoapp.com
+---------------------------------------------------
+
